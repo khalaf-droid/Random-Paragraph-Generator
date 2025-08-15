@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    background: linear-gradient(135deg, #f74813, #0854c0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+
+label {
+    text-decoration: underline;
+    font-weight: 600;
+    color: #333;
+}
+
+
+.card {
+    max-width: 900px;
+    width: 100%;
+    background-color: #fff;
+    margin: 20px auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    padding: 30px 40px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+
+.row div {
+    flex: 1;
+    padding: 5px;
+}
+
+
+.row input {
+    width: 100%;
+    max-width: 120px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ff5a3c;
+    outline: none;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.2s ease;
+}
+
+.row input:focus {
+    border-color: #0854c0;
+    box-shadow: 0 0 5px rgba(8, 84, 192, 0.5);
+}
+
+
+.row button {
+    background-color: #e46141;
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.row button:hover {
+    background-color: #c94a2c;
+    transform: translateY(-2px);
+}
+
+
+.row p {
+    margin-top: 12px;
+    font-size: 16px;
+    text-align: justify;
+    color: #444;
+    line-height: 1.6;
+}
+
+
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .row input,
+    .row button {
+        width: 100%;
+    }
+}
